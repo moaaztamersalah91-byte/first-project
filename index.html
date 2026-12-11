@@ -1,0 +1,311 @@
+<!doctype html>
+<html lang="en">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>Bite House | Home</title>
+    <link
+      rel="stylesheet"
+      href="CSS/Desktop.css"
+      media="(min-width: 1025px)"
+    />
+    <link
+      rel="stylesheet"
+      href="CSS/Mobile.css"
+      media="(max-width: 767px)"
+    />
+    <link
+      rel="stylesheet"
+      href="CSS/Tablet.css"
+      media="(min-width: 768px) and (max-width: 1024px)"
+    />
+    <link
+      href="https://unpkg.com/boxicons@2.1.4/css/boxicons.min.css"
+      rel="stylesheet"
+    />
+    <link
+      rel="stylesheet"
+      href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.7.2/css/all.min.css"
+    />
+  </head>
+  <body>
+
+    <!--NAVIGATION FOR COMPUTER-->
+
+    <nav class="Desktop-menu">
+      <a href="index.html"><img src="assets/Images/Logo.webp" alt="Logo" /></a>
+      <h3>
+        <a href="index.html">Bite <span class="p-nav">House</span></a>
+      </h3>
+      <p class="p-bitehouse">R e s t a u r a n t</p>
+      <ul id="links-navigation">
+        <li>
+          <a href="index.html"><i class="bx bx-home-alt bx-nav"></i>Home</a>
+        </li>
+        <li>
+          <a href="HTML/Menu.html"><i class="bx bx-fork"></i>Menu</a>
+        </li>
+        <li>
+          <a href="HTML/About.html"><i class="bx bx-group"></i>About</a>
+        </li>
+        <li>
+          <a href="HTML/Gallery.html"
+            ><i class="bx bx-photo-album bx-nav"></i>Gallery</a
+          >
+        </li>
+        <li>
+          <a href="HTML/Book Table.html"
+            ><i class="bx bx-calendar-plus bx-nav"></i>Book a Table</a
+          >
+        </li>
+        <li>
+          <a href="HTML/Contact.html"
+            ><i class="bx bx-envelope bx-nav"></i>Contact</a
+          >
+        </li>
+      </ul>
+      <i class="bx bx-moon mode-icon"></i>
+      <button class="language-btn">AR</button>
+    </nav>
+
+    <!--NAVIGATION FOR MOBILE-->
+
+    <nav class="menu-mobile">
+      <a href="index.html"><img src="assets/Images/Logo.webp" alt="Logo" /></a>
+      <h3>
+        <a href="index.html">Bite <span>House</span></a>
+      </h3>
+      <div class="div-btns">
+        <button class="language-btn">AR</button>
+        <i class="bx bx-moon mode-icon"></i>
+        <button class="menu-toggle" type="button" aria-label="Menu" aria-expanded="false">
+          <i class="bx bx-menu"></i>
+        </button>
+      </div>
+      <div class="popup-pages">
+        <ul>
+          <li><a href="index.html"><i class="bx bx-home-alt"></i>Home</a></li>
+          <li><a href="HTML/Menu.html"><i class="bx bx-fork"></i>Menu</a></li>
+          <li><a href="HTML/About.html"><i class="bx bx-group"></i>About</a></li>
+          <li><a href="HTML/Gallery.html"><i class="bx bx-photo-album"></i>Gallery</a></li>
+          <li><a href="HTML/Book Table.html"><i class="bx bx-calendar-plus"></i>Book a Table</a></li>
+          <li><a href="HTML/Contact.html"><i class="bx bx-envelope"></i>Contact</a></li>
+        </ul>
+      </div>
+    </nav>
+
+
+    <!--HERO-->
+
+    <section class="hero">
+      <img
+        class="hero-img"
+        src="assets/Images/Hero Images/Hero1.webp"
+        alt="Hero"
+      />
+      <a href="HTML/Menu.html"><button class="btn-hero">Order Now &rarr;</button></a>
+      <button class="previous-img slide">&lsaquo;</button>
+      <button class="next-img slide">&rsaquo;</button>
+    </section>
+    <div class="contain-dots">
+      <div class="dot"></div>
+      <div class="dot"></div>
+      <div class="dot"></div>
+      <div class="dot"></div>
+      <div class="dot"></div>
+      <div class="dot"></div>
+    </div>
+    <div class="popular-header">
+      <hr class="hr-left" />
+      <h1 class="papular">Popular Dishes</h1>
+      <p class="papular-paragraph">Our most loved dishes, made with passion</p>
+      <hr class="hr-right" />
+    </div>
+
+    <!--POPULAR DISHES-->
+
+    <div class="contain-popular-dishes">
+      <article class="dish-card dish-card--best">
+        <!-- Sparkles + badge are for the Best Seller card only -->
+        <span class="dish-card__spark dish-card__spark--1"></span>
+        <span class="dish-card__spark dish-card__spark--2"></span>
+        <span class="dish-card__spark dish-card__spark--3"></span>
+        <span class="dish-card__badge">
+          <i class="fa-solid fa-crown"></i>
+          Best Seller
+        </span>
+
+        <button class="dish-card__fav" type="button">
+          <i class="fa-regular fa-heart"></i>
+        </button>
+
+        <div class="dish-card__media">
+          <img
+            src="assets/Images/Popular Dishes/Burger.webp"
+            alt="Royal Burger"
+          />
+        </div>
+
+        <div class="dish-card__body">
+          <h3 class="dish-card__name">Royal Burger</h3>
+          <p class="dish-card__desc">
+            Juicy royal burger with fresh ingredients.
+          </p>
+
+          <div class="dish-card__footer">
+            <span class="dish-card__price"> $15 </span>
+            <span class="dish-card__rating">
+              <i class="fa-solid fa-star"></i>
+              4.9
+            </span>
+            <a class="dish-card__btn" href="HTML/Menu.html">
+              <i class="fa-solid fa-cart-shopping"></i>
+              Order Now
+              <i class="fa-solid fa-arrow-right"></i>
+            </a>
+          </div>
+        </div>
+      </article>
+      <article class="dish-card">
+        <button class="dish-card__fav" type="button">
+          <i class="fa-regular fa-heart"></i>
+        </button>
+
+        <div class="dish-card__media">
+          <img
+            src="assets/Images/Popular Dishes/Spaggetti Bolognese.webp"
+            alt="Royal Burger"
+          />
+        </div>
+
+        <div class="dish-card__body">
+          <h3 class="dish-card__name">Spaghetti Bolognese</h3>
+          <p class="dish-card__desc">Classic Ittalian Pasta.</p>
+
+          <div class="dish-card__footer">
+            <span class="dish-card__price"> $13 </span>
+            <span class="dish-card__rating">
+              <i class="fa-solid fa-star"></i>
+              4.8
+            </span>
+            <a class="dish-card__btn" href="HTML/Menu.html">
+              <i class="fa-solid fa-cart-shopping"></i>
+              Order Now
+              <i class="fa-solid fa-arrow-right"></i>
+            </a>
+          </div>
+        </div>
+      </article>
+      <article class="dish-card">
+        <button class="dish-card__fav" type="button">
+          <i class="fa-regular fa-heart"></i>
+        </button>
+
+        <div class="dish-card__media">
+          <img
+            src="assets/Images/Popular Dishes/Crispy Chicken.webp"
+            alt="Royal Burger"
+          />
+        </div>
+
+        <div class="dish-card__body">
+          <h3 class="dish-card__name">Crispy Chicken</h3>
+          <p class="dish-card__desc">Crispy & delicious.</p>
+
+          <div class="dish-card__footer">
+            <span class="dish-card__price"> $14 </span>
+            <span class="dish-card__rating">
+              <i class="fa-solid fa-star"></i>
+              4.8
+            </span>
+            <a class="dish-card__btn" href="HTML/Menu.html">
+              <i class="fa-solid fa-cart-shopping"></i>
+              Order Now
+              <i class="fa-solid fa-arrow-right"></i>
+            </a>
+          </div>
+        </div>
+      </article>
+      <article class="dish-card">
+        <button class="dish-card__fav" type="button">
+          <i class="fa-regular fa-heart"></i>
+        </button>
+
+        <div class="dish-card__media">
+          <img
+            src="assets/Images/Popular Dishes/Lava Cake.webp"
+            alt="Royal Burger"
+          />
+        </div>
+
+        <div class="dish-card__body">
+          <h3 class="dish-card__name">Lava Cake</h3>
+          <p class="dish-card__desc">Rich Chocolate dessert.</p>
+          <div class="dish-card__footer">
+            <span class="dish-card__price"> $11 </span>
+            <span class="dish-card__rating">
+              <i class="fa-solid fa-star"></i>
+              4.9
+            </span>
+            <a class="dish-card__btn" href="HTML/Menu.html">
+              <i class="fa-solid fa-cart-shopping"></i>
+              Order Now
+              <i class="fa-solid fa-arrow-right"></i>
+            </a>
+          </div>
+        </div>
+      </article>
+      <article class="dish-card">
+        <button class="dish-card__fav" type="button">
+          <i class="fa-regular fa-heart"></i>
+        </button>
+
+        <div class="dish-card__media">
+          <img
+            src="assets/Images/Popular Dishes/Grilled Steak.webp"
+            alt="Royal Burger"
+          />
+        </div>
+
+        <div class="dish-card__body">
+          <h3 class="dish-card__name">Grilled Steak</h3>
+          <p class="dish-card__desc">Healthy & tasty.</p>
+
+          <div class="dish-card__footer">
+            <span class="dish-card__price"> $18 </span>
+            <span class="dish-card__rating">
+              <i class="fa-solid fa-star"></i>
+              4.9
+            </span>
+            <a class="dish-card__btn" href="HTML/Menu.html">
+              <i class="fa-solid fa-cart-shopping"></i>
+              Order Now
+              <i class="fa-solid fa-arrow-right"></i>
+            </a>
+          </div>
+        </div>
+      </article>
+    </div>
+
+    <!--FOOTER-->
+
+    <footer>
+      <img src="assets/Images/Footer.webp" alt="Footer">
+      <div class="dish"></div>
+      <div class="head"></div>
+      <div class="dish-1"></div>
+      <h2 id="h2-footer">
+        Good Food, <span id="great">Great Moments</span>
+      </h2>
+      <p id="p-footer">
+        Share delicious moments with your family and friends.
+      </p>
+      <a href="HTML/Menu.html"><button class="btn-footer">Order Now
+        <i class="fa-solid fa-arrow-right"></i>
+      </button>
+      </a>
+    </footer>
+
+    <script src="JS/app.js"></script>
+  </body>
+</html>

@@ -1,0 +1,363 @@
+<!doctype html>
+<html lang="en">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>Bite House-Book Table</title>
+    <link
+      rel="stylesheet"
+      href="../CSS/Desktop.css"
+      media="(min-width: 1025px)"
+    />
+    <link
+      rel="stylesheet"
+      href="../CSS/Mobile.css"
+      media="(max-width: 767px)"
+    />
+    <link
+      rel="stylesheet"
+      href="../CSS/Tablet.css"
+      media="(min-width: 768px) and (max-width: 1024px)"
+    />
+    <link
+      href="https://unpkg.com/boxicons@2.1.4/css/boxicons.min.css"
+      rel="stylesheet"
+    />
+    <link
+      rel="stylesheet"
+      href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.7.2/css/all.min.css"
+    />
+  </head>
+  <body>
+    <!--NAVIGATION FOR COMPUTER-->
+
+    <nav class="Desktop-menu">
+      <a href="../index.html"><img src="../assets/Images/Logo.webp" alt="Logo" /></a>
+      <h3>
+        <a href="../index.html">Bite <span class="p-nav">House</span></a>
+      </h3>
+      <p class="p-bitehouse">R e s t a u r a n t</p>
+      <ul id="links-navigation">
+        <li>
+          <a href="../index.html"><i class="bx bx-home-alt bx-nav"></i>Home</a>
+        </li>
+        <li>
+          <a href="Menu.html"><i class="bx bx-fork"></i>Menu</a>
+        </li>
+        <li>
+          <a href="About.html"><i class="bx bx-group"></i>About</a>
+        </li>
+        <li>
+          <a href="Gallery.html"
+            ><i class="bx bx-photo-album bx-nav"></i>Gallery</a
+          >
+        </li>
+        <li>
+          <a href="Book Table.html"
+            ><i class="bx bx-calendar-plus bx-nav"></i>Book a Table</a
+          >
+        </li>
+        <li>
+          <a href="Contact.html"
+            ><i class="bx bx-envelope bx-nav"></i>Contact</a
+          >
+        </li>
+      </ul>
+      <i class="bx bx-moon mode-icon"></i>
+      <button class="language-btn">AR</button>
+    </nav>
+
+    <!--NAVIGATION FOR MOBILE-->
+
+    <nav class="menu-mobile">
+      <a href="../index.html"><img src="../assets/Images/Logo.webp" alt="Logo" /></a>
+      <h3>
+        <a href="../index.html">Bite <span>House</span></a>
+      </h3>
+      <div class="div-btns">
+        <button class="language-btn">AR</button>
+        <i class="bx bx-moon mode-icon"></i>
+        <button class="menu-toggle" type="button" aria-label="Menu" aria-expanded="false">
+          <i class="bx bx-menu"></i>
+        </button>
+      </div>
+      <div class="popup-pages">
+        <ul>
+          <li><a href="../index.html"><i class="bx bx-home-alt"></i>Home</a></li>
+          <li><a href="Menu.html"><i class="bx bx-fork"></i>Menu</a></li>
+          <li><a href="About.html"><i class="bx bx-group"></i>About</a></li>
+          <li><a href="Gallery.html"><i class="bx bx-photo-album"></i>Gallery</a></li>
+          <li><a href="Book Table.html"><i class="bx bx-calendar-plus"></i>Book a Table</a></li>
+          <li><a href="Contact.html"><i class="bx bx-envelope"></i>Contact</a></li>
+        </ul>
+      </div>
+    </nav>
+
+
+    <section class="hero">
+      <img
+        class="hero-img"
+        src="../assets/Images/Hero Images/Hero-Booking-Table.webp"
+        alt="Hero"
+      />
+    </section>
+
+    <div class="contain-sections-booking">
+      <section class="book-table-img">
+        <img
+          src="../assets/Images/Book Table Images/book table.webp"
+          alt="book table"
+        />
+      </section>
+
+      <section class="booking">
+        <div class="booking-header">
+          <div class="contain-svg-clender-booking">
+            <svg
+              aria-hidden="true"
+              xmlns="http://www.w3.org/2000/svg"
+              width="24"
+              height="24"
+              fill="none"
+              viewBox="0 0 24 24"
+            >
+              <path
+                stroke="currentColor"
+                stroke-linecap="round"
+                stroke-linejoin="round"
+                stroke-width="2"
+                d="M4 10h16m-8-3V4M7 7V4m10 3V4M5 20h14a1 1 0 0 0 1-1V7a1 1 0 0 0-1-1H5a1 1 0 0 0-1 1v12a1 1 0 0 0 1 1Zm3-7h.01v.01H8V13Zm4 0h.01v.01H12V13Zm4 0h.01v.01H16V13Zm-8 4h.01v.01H8V17Zm4 0h.01v.01H12V17Zm4 0h.01v.01H16V17Z"
+              />
+            </svg>
+          </div>
+
+          <div class="booking-title">
+            <h2>Reserve Your <span>Table</span></h2>
+            <p>Enjoy a wonderful dining experience with your loved ones.</p>
+          </div>
+        </div>
+
+        <div class="line"></div>
+
+        <form class="contain-forms" id="booking-form">
+          <!-- Date -->
+          <div class="booking-input">
+            <i class="fa-regular fa-calendar"></i>
+            <input type="date" id="booking-date" required />
+            <label for="booking-date">Date</label>
+            <i class="fa-solid fa-chevron-down arrow"></i>
+          </div>
+
+          <!-- Time -->
+          <div class="booking-input">
+            <i class="fa-regular fa-clock"></i>
+            <input type="time" id="booking-time" required />
+            <label for="booking-time">Time</label>
+            <i class="fa-solid fa-chevron-down arrow"></i>
+          </div>
+
+          <!-- Guests -->
+          <div class="booking-input">
+            <i class="fa-solid fa-users"></i>
+            <select id="guests" required>
+              <option value="" selected disabled hidden></option>
+              <option value="1">1 Guest</option>
+              <option value="2">2 Guests</option>
+              <option value="3">3 Guests</option>
+              <option value="4">4 Guests</option>
+              <option value="5">5 Guests</option>
+              <option value="6">6 Guests</option>
+            </select>
+            <label for="guests">Number of Guests</label>
+            <i class="fa-solid fa-chevron-down arrow"></i>
+          </div>
+
+          <!-- Phone -->
+          <div class="booking-input">
+            <i class="fa-solid fa-phone"></i>
+            <input
+              type="tel"
+              id="booking-phone"
+              inputmode="tel"
+              autocomplete="tel"
+              placeholder="Your Phone"
+              required
+            />
+          </div>
+
+          <button type="submit" class="btn-book-table-now">
+            <svg
+              aria-hidden="true"
+              xmlns="http://www.w3.org/2000/svg"
+              width="24"
+              height="24"
+              fill="none"
+              viewBox="0 0 24 24"
+            >
+              <path
+                stroke="currentColor"
+                stroke-linecap="round"
+                stroke-linejoin="round"
+                stroke-width="2"
+                d="M4 10h16m-8-3V4M7 7V4m10 3V4M5 20h14a1 1 0 0 0 1-1V7a1 1 0 0 0-1-1H5a1 1 0 0 0-1 1v12a1 1 0 0 0 1 1Zm3-7h.01v.01H8V13Zm4 0h.01v.01H12V13Zm4 0h.01v.01H16V13Zm-8 4h.01v.01H8V17Zm4 0h.01v.01H12V17Zm4 0h.01v.01H16V17Z"
+              />
+            </svg>
+            Book Now
+          </button>
+        </form>
+      </section>
+    </div>
+
+    <div class="dark-site"></div>
+
+    <div class="check-booking">
+      <button type="button" aria-label="Close" class="btn-closing-booking-checked">
+        <svg
+          class="w-6 h-6 text-gray-800 dark:text-white"
+          aria-hidden="true"
+          xmlns="http://www.w3.org/2000/svg"
+          width="24"
+          height="24"
+          fill="none"
+          viewBox="0 0 24 24"
+        >
+          <path
+            stroke="currentColor"
+            stroke-linecap="round"
+            stroke-linejoin="round"
+            stroke-width="2"
+            d="M6 18 17.94 6M18 18 6.06 6"
+          />
+        </svg>
+      </button>
+      <div class="contain-svg-clender-booking">
+        <svg
+          aria-hidden="true"
+          xmlns="http://www.w3.org/2000/svg"
+          width="24"
+          height="24"
+          fill="none"
+          viewBox="0 0 24 24"
+        >
+          <path
+            stroke="currentColor"
+            stroke-linecap="round"
+            stroke-linejoin="round"
+            stroke-width="2"
+            d="M4 10h16m-8-3V4M7 7V4m10 3V4M5 20h14a1 1 0 0 0 1-1V7a1 1 0 0 0-1-1H5a1 1 0 0 0-1 1v12a1 1 0 0 0 1 1Zm3-7h.01v.01H8V13Zm4 0h.01v.01H12V13Zm4 0h.01v.01H16V13Zm-8 4h.01v.01H8V17Zm4 0h.01v.01H12V17Zm4 0h.01v.01H16V17Z"
+          />
+        </svg>
+      </div>
+      <p>Are you sure you want to confirm this reservation?</p>
+      <button class="yes">Yes.</button>
+      <button class="no">No.</button>
+    </div>
+
+    <div class="booking-checked-yes booking-checked">
+      <button class="btn-closing-booking-checked">
+        <svg
+          class="w-6 h-6 text-gray-800 dark:text-white"
+          aria-hidden="true"
+          xmlns="http://www.w3.org/2000/svg"
+          width="24"
+          height="24"
+          fill="none"
+          viewBox="0 0 24 24"
+        >
+          <path
+            stroke="currentColor"
+            stroke-linecap="round"
+            stroke-linejoin="round"
+            stroke-width="2"
+            d="M6 18 17.94 6M18 18 6.06 6"
+          />
+        </svg>
+      </button>
+      <div class="contain-checked">
+        <svg
+          class="w-[48px] h-[48px] text-gray-800 dark:text-white"
+          aria-hidden="true"
+          xmlns="http://www.w3.org/2000/svg"
+          width="24"
+          height="24"
+          fill="none"
+          viewBox="0 0 24 24"
+        >
+          <path
+            stroke="currentColor"
+            stroke-linecap="round"
+            stroke-linejoin="round"
+            stroke-width="2"
+            d="M5 11.917 9.724 16.5 19 7.5"
+          />
+        </svg>
+      </div>
+      <h3>Booking <span>Confirmed!</span></h3>
+      <p>Thank you! Your table is reserved. We look forward to seeing you.</p>
+      <button class="close-booking-checked-btn">Close</button>
+    </div>
+
+    <div class="booking-checked-no booking-checked">
+      <button class="btn-closing-booking-checked">
+        <svg
+          class="w-6 h-6 text-gray-800 dark:text-white"
+          aria-hidden="true"
+          xmlns="http://www.w3.org/2000/svg"
+          width="24"
+          height="24"
+          fill="none"
+          viewBox="0 0 24 24"
+        >
+          <path
+            stroke="currentColor"
+            stroke-linecap="round"
+            stroke-linejoin="round"
+            stroke-width="2"
+            d="M6 18 17.94 6M18 18 6.06 6"
+          />
+        </svg>
+      </button>
+      <div class="contain-checked">
+        <svg
+          class="w-6 h-6 text-gray-800 dark:text-white"
+          aria-hidden="true"
+          xmlns="http://www.w3.org/2000/svg"
+          width="24"
+          height="24"
+          fill="none"
+          viewBox="0 0 24 24"
+        >
+          <path
+            stroke="currentColor"
+            stroke-linecap="round"
+            stroke-linejoin="round"
+            stroke-width="2"
+            d="M6 18 17.94 6M18 18 6.06 6"
+          />
+        </svg>
+      </div>
+      <h3>Booking <span>Cancelled!</span></h3>
+      <p>Your reservation was cancelled. You can book a new table anytime.</p>
+      <button class="close-booking-checked-btn">Close</button>
+    </div>
+
+    <!--FOOTER-->
+
+    <footer>
+      <img src="../assets/Images/Footer.webp" alt="Footer" />
+      <div class="dish"></div>
+      <div class="head"></div>
+      <div class="dish-1"></div>
+      <h2 id="h2-footer">Good Food, <span id="great">Great Moments</span></h2>
+      <p id="p-footer">Share delicious moments with your family and friends.</p>
+      <a href="Menu.html"
+        ><button class="btn-footer">
+          Order Now
+          <i class="fa-solid fa-arrow-right"></i>
+        </button>
+      </a>
+    </footer>
+
+    <script src="../JS/app.js"></script>
+  </body>
+</html>

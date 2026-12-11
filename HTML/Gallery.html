@@ -1,0 +1,512 @@
+<!doctype html>
+<html lang="en">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>Bite House-Gallery</title>
+    <link
+      rel="stylesheet"
+      href="../CSS/Desktop.css"
+      media="(min-width: 1025px)"
+    />
+    <link
+      rel="stylesheet"
+      href="../CSS/Mobile.css"
+      media="(max-width: 767px)"
+    />
+    <link
+      rel="stylesheet"
+      href="../CSS/Tablet.css"
+      media="(min-width: 768px) and (max-width: 1024px)"
+    />
+    <link
+      href="https://unpkg.com/boxicons@2.1.4/css/boxicons.min.css"
+      rel="stylesheet"
+    />
+    <link
+      rel="stylesheet"
+      href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.7.2/css/all.min.css"
+    />
+  </head>
+  <body>
+    <!--NAVIGATION FOR COMPUTER-->
+
+    <nav class="Desktop-menu">
+      <a href="../index.html"><img src="../assets/Images/Logo.webp" alt="Logo" /></a>
+      <h3>
+        <a href="../index.html">Bite <span class="p-nav">House</span></a>
+      </h3>
+      <p class="p-bitehouse">R e s t a u r a n t</p>
+      <ul id="links-navigation">
+        <li>
+          <a href="../index.html"><i class="bx bx-home-alt bx-nav"></i>Home</a>
+        </li>
+        <li>
+          <a href="Menu.html"><i class="bx bx-fork"></i>Menu</a>
+        </li>
+        <li>
+          <a href="About.html"><i class="bx bx-group"></i>About</a>
+        </li>
+        <li>
+          <a href="Gallery.html"
+            ><i class="bx bx-photo-album bx-nav"></i>Gallery</a
+          >
+        </li>
+        <li>
+          <a href="Book Table.html"
+            ><i class="bx bx-calendar-plus bx-nav"></i>Book a Table</a
+          >
+        </li>
+        <li>
+          <a href="Contact.html"
+            ><i class="bx bx-envelope bx-nav"></i>Contact</a
+          >
+        </li>
+      </ul>
+      <i class="bx bx-moon mode-icon"></i>
+      <button class="language-btn">AR</button>
+    </nav>
+
+    <!--NAVIGATION FOR MOBILE-->
+
+    <nav class="menu-mobile">
+      <a href="../index.html"><img src="../assets/Images/Logo.webp" alt="Logo" /></a>
+      <h3>
+        <a href="../index.html">Bite <span>House</span></a>
+      </h3>
+      <div class="div-btns">
+        <button class="language-btn">AR</button>
+        <i class="bx bx-moon mode-icon"></i>
+        <button class="menu-toggle" type="button" aria-label="Menu" aria-expanded="false">
+          <i class="bx bx-menu"></i>
+        </button>
+      </div>
+      <div class="popup-pages">
+        <ul>
+          <li><a href="../index.html"><i class="bx bx-home-alt"></i>Home</a></li>
+          <li><a href="Menu.html"><i class="bx bx-fork"></i>Menu</a></li>
+          <li><a href="About.html"><i class="bx bx-group"></i>About</a></li>
+          <li><a href="Gallery.html"><i class="bx bx-photo-album"></i>Gallery</a></li>
+          <li><a href="Book Table.html"><i class="bx bx-calendar-plus"></i>Book a Table</a></li>
+          <li><a href="Contact.html"><i class="bx bx-envelope"></i>Contact</a></li>
+        </ul>
+      </div>
+    </nav>
+
+
+    <!--HERO-->
+
+    <section class="hero">
+      <img
+        class="hero-img"
+        src="../assets/Images/Hero Images/Hero-Gallery.webp"
+        alt="Hero"
+      />
+    </section>
+
+    <div class="parent-contain-dishes-menu">
+      <hr class="hr-left-menu hr-menu" />
+      <hr class="hr-right-menu hr-menu" />
+
+      <div class="contain-menu-dishes">
+        <div class="menu-dishes menu-all-dishes">
+          <button class="menu-dishes-btn all-dishes-btn" aria-label="All Dishes">
+            <div class="menu-dish"></div>
+            <div class="menu-dish-head"></div>
+            <div class="menu-dish-1"></div>
+            <h2>All Dishes</h2>
+          </button>
+        </div>
+        <div class="menu-dishes menu-main-dishes-filtring">
+          <button class="menu-dishes-btn main-dishes-btn" aria-label="Main Dishes">
+            <svg
+              class="w-6 h-6 text-gray-800 dark:text-white"
+              aria-hidden="true"
+              xmlns="http://www.w3.org/2000/svg"
+              width="24"
+              height="24"
+              fill="none"
+              viewBox="0 0 24 24"
+            >
+              <path
+                stroke="currentColor"
+                stroke-linecap="round"
+                stroke-linejoin="round"
+                stroke-width="2"
+                d="m4 12 2.66667-1 2.66666 1L12 11l2.6667 1 2.6666-1L20 12m-1 5H5v1c0 1.1046.89543 2 2 2h10c1.1046 0 2-.8954 2-2v-1ZM5 9.00003h14v-1c0-2.20914-1.7909-4-4-4H9c-2.20914 0-4 1.79086-4 4v1ZM18.5 14h-13c-.82843 0-1.5.6716-1.5 1.5 0 .8285.67157 1.5 1.5 1.5h13c.8284 0 1.5-.6715 1.5-1.5 0-.8284-.6716-1.5-1.5-1.5Z"
+              />
+            </svg>
+            <h2>Main Dishes</h2>
+          </button>
+        </div>
+        <div class="menu-dishes pizza-filtring">
+          <button class="menu-dishes-btn pizza-btn" aria-label="Pizzas">
+            <svg
+              class="w-6 h-6 text-gray-800 dark:text-white"
+              aria-hidden="true"
+              xmlns="http://www.w3.org/2000/svg"
+              width="24"
+              height="24"
+              fill="none"
+              viewBox="0 0 24 24"
+            >
+              <g clip-path="url(#a)">
+                <path
+                  stroke="currentColor"
+                  stroke-linecap="round"
+                  stroke-linejoin="round"
+                  stroke-width="2"
+                  d="m10.4149 10.7623.0005.0109m3.0868 3.0764.0005.0108M8.91554 15.349l.00046.0108m-.8276-8.44549L4.39857 19.9133l12.95163-3.7371m-.8271-8.43475c2.0971 2.09707 3.269 4.77055 3.5172 7.51635.067.7413-.4619 1.3752-1.1869 1.5293-1.0146.2158-1.9613-.5811-2.0926-1.615-.2412-1.9-.9437-3.5721-2.52-5.1484-1.5779-1.57793-3.3173-2.3457-5.25302-2.61955-1.02139-.1445-1.79555-1.1099-1.5387-2.10314.17236-.66653.76818-1.14208 1.45754-1.08543 2.78088.22851 5.49388 1.40332 7.61648 3.52587Z"
+                />
+              </g>
+              <defs>
+                <clipPath id="a">
+                  <path fill="#fff" d="M0 0h24v24H0z" />
+                </clipPath>
+              </defs>
+            </svg>
+            <h2>Pizzas</h2>
+          </button>
+        </div>
+        <div class="menu-dishes pasta-filtring">
+          <button class="menu-dishes-btn pasta-btn" aria-label="Pastas">
+            <svg
+              class="w-6 h-6 text-gray-800 dark:text-white"
+              aria-hidden="true"
+              xmlns="http://www.w3.org/2000/svg"
+              width="24"
+              height="24"
+              fill="none"
+              viewBox="0 0 24 24"
+            >
+              <path
+                stroke="currentColor"
+                stroke-linecap="round"
+                stroke-linejoin="round"
+                stroke-width="2"
+                d="M18.011 13H20c-.367 2.5551-2.32 4.6825-4.9766 5.6162V20H8.97661v-1.3838C6.31996 17.6825 4.36697 15.5551 4 13h14.011Zm0 0c1.0995-.0059 1.989-.8991 1.989-2 0-.8637-.5475-1.59948-1.3143-1.87934M18.011 13H18m0-3.99997c.2409 0 .4718.04258.6857.12063m0 0c.8367-1.0335.7533-2.67022-.2802-3.50694-1.0335-.83672-2.5496-.6772-3.3864.35631-.293-1.50236-1.7485-2.15377-3.2509-1.8607-1.5023.29308-2.48263 1.74856-2.18956 3.25092C8.9805 6.17263 7.6182 5.26418 6.15462 6.00131 4.967 6.59945 4.45094 8.19239 5.04909 9.38002m0 0C4.37083 9.66467 4 10.3357 4 11.1174 4 12.1571 4.84288 13 5.88263 13m-.83354-3.61998c.2866-.12029 1.09613-.40074 2.04494.3418m5.27497-.89091c1.0047-.4589 2.1913-.01641 2.6502.98832"
+              />
+            </svg>
+            <h2>Pastas</h2>
+          </button>
+        </div>
+        <div class="menu-dishes dessert-filtring">
+          <button class="menu-dishes-btn dessert-btn" aria-label="Desserts">
+            <svg
+              class="w-6 h-6 text-gray-800 dark:text-white"
+              aria-hidden="true"
+              xmlns="http://www.w3.org/2000/svg"
+              width="24"
+              height="24"
+              fill="none"
+              viewBox="0 0 24 24"
+            >
+              <path
+                stroke="currentColor"
+                stroke-linecap="round"
+                stroke-linejoin="round"
+                stroke-width="2"
+                d="M5 17.4302V15h4.33332M5 17.4302V21h14v-6h-4.3333M5 17.4302c.38672.3365.923.5698 1.66666.5698 2.66664 0 2.66666-3 2.66666-3m5.33338 0H9.33332m5.33338 0s0 3-2.6667 3c-2.66668 0-2.66668-3-2.66668-3m5.33338 0s0 3 2.6666 3c.7437 0 1.28-.2333 1.6667-.5698m-7-9.43017c.1093 0 2-1.11929 2-2.5s-1.9079-2.5-2-2.5c-.0921 0-2 1.11929-2 2.5s1.8947 2.5 2 2.5Zm0 0V11m-6 0v4h12v-4H6Z"
+              />
+            </svg>
+            <h2>Dessetes</h2>
+          </button>
+        </div>
+        <div class="menu-dishes drink-filtring">
+          <button class="menu-dishes-btn drinks-btn" aria-label="Drinks">
+            <svg
+              class="w-[24px] h-[24px] text-gray-800 dark:text-white"
+              aria-hidden="true"
+              xmlns="http://www.w3.org/2000/svg"
+              width="24"
+              height="24"
+              fill="none"
+              viewBox="0 0 24 24"
+            >
+              <path
+                stroke="currentColor"
+                stroke-linecap="round"
+                stroke-linejoin="round"
+                stroke-width="2"
+                d="M12 14c2.7614 0 5-2.6679 5-5.42928C17 7.18458 15.8809 4.06255 15.5 3h-7C8.15198 4.02095 7 7.17202 7 8.57072 7 11.3321 9.23858 14 12 14Zm0 0v7m0 0H9m3 0h3M7 9h9"
+              />
+            </svg>
+            <h2>Drinks</h2>
+          </button>
+        </div>
+      </div>
+    </div>
+
+    <div class="contain-gallery-images">
+      <article class="card-gallery main-dishes">
+        <img src="../assets/Images/Gallery Images/Burger.webp" alt="Burger" />
+        <button class="press-card-gallery-btn btn-burger-details">
+          Press to View Details
+        </button>
+      </article>
+      <article class="card-gallery main-dishes">
+        <img
+          src="../assets/Images/Gallery Images/Chicken Crispy.webp"
+          alt="Crispy Chicken"
+        />
+        <button class="press-card-gallery-btn btn-Chicken-Crispy-details">
+          Press to View Details
+        </button>
+      </article>
+      <article class="card-gallery main-dishes pizza-dishes">
+        <img src="../assets/Images/Gallery Images/Pizza.webp" alt="Pizza" />
+        <button class="press-card-gallery-btn btn-pizza-details">
+          Press to View Details
+        </button>
+      </article>
+      <article class="card-gallery main-dishes">
+        <img
+          src="../assets/Images/Gallery Images/Grilled Steak.webp"
+          alt="Grilled Steak"
+        />
+        <button class="press-card-gallery-btn btn-Grilled-Steak-details">
+          Press to View Details
+        </button>
+      </article>
+      <article class="card-gallery main-dishes">
+        <img
+          src="../assets/Images/Gallery Images/Grilled Salamon.webp"
+          alt="Grilled Salamon"
+        />
+        <button class="press-card-gallery-btn btn-Grilled-Salamon-details">
+          Press to View Details
+        </button>
+      </article>
+      <article class="card-gallery pasta">
+        <img
+          src="../assets/Images/Gallery Images/Spaghetti Bolognes.webp"
+          alt="Spaggetti Bolognes"
+        />
+        <button class="press-card-gallery-btn btn-Spaghetti-Bolognes-details">
+          Press to View Details
+        </button>
+      </article>
+      <article class="card-gallery desserts">
+        <img
+          src="../assets/Images/Gallery Images/Lava Cake.webp"
+          alt="Lava Cake"
+        />
+        <button class="press-card-gallery-btn btn-Lava-Cake-details">
+          Press to View Details
+        </button>
+      </article>
+      <article class="card-gallery desserts">
+        <img
+          src="../assets/Images/Gallery Images/Chocolate Brownie.webp"
+          alt="chocolate Brownie"
+        />
+        <button class="press-card-gallery-btn btn-Chocolate-Brownie-details">
+          Press to View Details
+        </button>
+      </article>
+      <article class="card-gallery drinks">
+        <img
+          src="../assets/Images/Gallery Images/Mango Juice.webp"
+          alt="Mango Juice"
+        />
+        <button class="press-card-gallery-btn btn-Mango-Juice-details">
+          Press to View Details
+        </button>
+      </article>
+      <article class="card-gallery drinks">
+        <img
+          src="../assets/Images/Gallery Images/Strawberry Milkshake.webp"
+          alt="Strawberry Milkshake"
+        />
+        <button class="press-card-gallery-btn btn-Strawberry-Milkshake-details">
+          Press to View Details
+        </button>
+      </article>
+    </div>
+
+    <div class="dark-site"></div>
+
+    <div class="card-details burger-details">
+      <img src="../assets/Images/Gallery Images/Burger.webp" alt="Burger" />
+      <h2>Royal Burger</h2>
+      <p>
+        A delicious grilled beef patty topped with melted cheese, fresh lettuce,
+        tomatoes, and our special royal sauce. A rich and juicy burger crafted
+        to deliver a truly royal taste in every bite!
+      </p>
+      <h3>$15</h3>
+      <i class="fa-solid fa-star"></i>
+      <h4>4.9</h4>
+      <button class="close-card-details">close the tab</button>
+    </div>
+
+    <div class="card-details crispy-chiken-details">
+      <img
+        src="../assets/Images/Gallery Images/Chicken Crispy.webp"
+        alt="Crispy Chicken"
+      />
+      <h2>Crispy Chicken</h2>
+      <p>
+        A crispy chicken fillet topped with fresh lettuce, ripe tomatoes, creamy
+        mayo, and our special spicy hot sauce. A crispy chicken burger made to
+        bring a really delicious taste in every bite!
+      </p>
+      <h3>$14</h3>
+      <i class="fa-solid fa-star"></i>
+      <h4>4.8</h4>
+      <button class="close-card-details">close the tab</button>
+    </div>
+
+    <div class="card-details italian-pizza-details">
+      <img src="../assets/Images/Gallery Images/Pizza.webp" alt="Pizza" />
+      <h2>Italian Pizza</h2>
+      <p>
+        A classic Italian pizza topped with fresh mozzarella, tomatoes, basil
+        leaves, and our fresh tomato sauce today! An Italian pizza made to bring
+        a really delicious taste in every single bite!
+      </p>
+      <h3>$12</h3>
+      <i class="fa-solid fa-star"></i>
+      <h4>4.9</h4>
+      <button class="close-card-details">close the tab</button>
+    </div>
+
+    <div class="card-details grilled-steak-details">
+      <img
+        src="../assets/Images/Gallery Images/Grilled Steak.webp"
+        alt="Grilled Steak"
+      />
+      <h2>Grilled Steak</h2>
+      <p>
+        A juicy grilled steak topped with fresh herbs, cracked pepper, garlic
+        butter, and our special house-made sauce. A juicy grilled steak made to
+        bring a really rich taste in every single bite!
+      </p>
+      <h3>$18</h3>
+      <i class="fa-solid fa-star"></i>
+      <h4>4.9</h4>
+      <button class="close-card-details">close the tab</button>
+    </div>
+
+    <div class="card-details grilled-salamon-details">
+      <img
+        src="../assets/Images/Gallery Images/Grilled Salamon.webp"
+        alt="Grilled Salamon"
+      />
+      <h2>Grilled Salamon</h2>
+      <p>
+        A fresh grilled salmon topped with fresh herbs, cracked pepper, lemon
+        butter, and our special house-made sauce. A tender grilled salmon made
+        to bring a very rich taste in every single bite!
+      </p>
+      <h3>$20</h3>
+      <i class="fa-solid fa-star"></i>
+      <h4>4.9</h4>
+      <button class="close-card-details">close the tab</button>
+    </div>
+
+    <div class="card-details pasta-details">
+      <img
+        src="../assets/Images/Gallery Images/Spaghetti Bolognes.webp"
+        alt="Spaggetti Bolognes"
+      />
+      <h2>Spaggetti Bolognes</h2>
+      <p>
+        A hearty spaghetti Bolognese topped with rich meat sauce, fresh herbs,
+        parmesan, and our homemade tomato sauce. A hearty spaghetti Bolognese
+        made to bring a rich taste in every single bite!
+      </p>
+      <h3>$13</h3>
+      <i class="fa-solid fa-star"></i>
+      <h4>4.8</h4>
+      <button class="close-card-details">close the tab</button>
+    </div>
+
+    <div class="card-details chocolate-brownie-details">
+      <img
+        src="../assets/Images/Gallery Images/Chocolate Brownie.webp"
+        alt="Chocolate Brownie"
+      />
+      <h2>Chocolate Brownie</h2>
+      <p>
+        A rich chocolate brownie topped with melted chocolate, crunchy nuts,
+        vanilla cream and our special fudge sauce. A chocolate brownie made to
+        bring the truly sweet taste in every single bite!
+      </p>
+      <h3>$9</h3>
+      <i class="fa-solid fa-star"></i>
+      <h4>4.8</h4>
+      <button class="close-card-details">close the tab</button>
+    </div>
+
+    <div class="card-details lava-cake-details">
+      <img
+        src="../assets/Images/Gallery Images/Lava Cake.webp"
+        alt="Lava Cake"
+      />
+      <h2>Lava Cake</h2>
+      <p>
+        A warm chocolate lava cake filled with melted chocolate, served with
+        vanilla ice cream, berries, and sweet sauce. A chocolate lava cake that
+        brings a rich, sweet taste with every single bite!
+      </p>
+      <h3>$11</h3>
+      <i class="fa-solid fa-star"></i>
+      <h4>4.9</h4>
+      <button class="close-card-details">close the tab</button>
+    </div>
+
+    <div class="card-details strawberry-milkshake-details">
+      <img
+        src="../assets/Images/Gallery Images/Strawberry Milkshake.webp"
+        alt="Strawberry Milkshake"
+      />
+      <h2>Strawberry Milkshake</h2>
+      <p>
+        A creamy strawberry milkshake blended with fresh strawberries, cold
+        milk, vanilla ice cream, and special sauce. A strawberry milkshake made
+        to bring a fresh sweet taste in every single sip!
+      </p>
+      <h3>$8</h3>
+      <i class="fa-solid fa-star"></i>
+      <h4>4.9</h4>
+      <button class="close-card-details">close the tab</button>
+    </div>
+
+    <div class="card-details mango-juice-details">
+      <img
+        src="../assets/Images/Gallery Images/Mango Juice.webp"
+        alt="Mango Juice"
+      />
+      <h2>Mango Juice</h2>
+      <p>
+        A refreshing mango juice blended with fresh, ripe mangoes, cold water,
+        fresh lime, and our special sweet syrup! A mango juice made to bring a
+        really refreshing flavor with every single sip!
+      </p>
+      <h3>$6</h3>
+      <i class="fa-solid fa-star"></i>
+      <h4>4.8</h4>
+      <button class="close-card-details">close the tab</button>
+    </div>
+
+    <!--FOOTER-->
+
+    <footer>
+      <img src="../assets/Images/Footer.webp" alt="Footer" />
+      <div class="dish"></div>
+      <div class="head"></div>
+      <div class="dish-1"></div>
+      <h2 id="h2-footer">Good Food, <span id="great">Great Moments</span></h2>
+      <p id="p-footer">Share delicious moments with your family and friends.</p>
+      <a href="Menu.html"
+        ><button class="btn-footer">
+          Order Now
+          <i class="fa-solid fa-arrow-right"></i>
+        </button>
+      </a>
+    </footer>
+
+    <script src="../JS/app.js"></script>
+  </body>
+</html>

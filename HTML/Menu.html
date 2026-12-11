@@ -1,0 +1,562 @@
+<!doctype html>
+<html lang="en">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>Bite House | Menu</title>
+    <link
+      rel="stylesheet"
+      href="../CSS/Desktop.css"
+      media="(min-width: 1025px)"
+    />
+    <link
+      rel="stylesheet"
+      href="../CSS/Mobile.css"
+      media="(max-width: 767px)"
+    />
+    <link
+      rel="stylesheet"
+      href="../CSS/Tablet.css"
+      media="(min-width: 768px) and (max-width: 1024px)"
+    />
+    <link
+      href="https://unpkg.com/boxicons@2.1.4/css/boxicons.min.css"
+      rel="stylesheet"
+    />
+    <link
+      rel="stylesheet"
+      href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.7.2/css/all.min.css"
+    />
+  </head>
+  <body>
+    <!--NAVIGATION FOR COMPUTER-->
+
+    <nav class="Desktop-menu">
+      <a href="../index.html"><img src="../assets/Images/Logo.webp" alt="Logo" /></a>
+      <h3>
+        <a href="../index.html">Bite <span class="p-nav">House</span></a>
+      </h3>
+      <p class="p-bitehouse">R e s t a u r a n t</p>
+      <ul id="links-navigation">
+        <li>
+          <a href="../index.html"><i class="bx bx-home-alt bx-nav"></i>Home</a>
+        </li>
+        <li>
+          <a href="Menu.html"><i class="bx bx-fork"></i>Menu</a>
+        </li>
+        <li>
+          <a href="About.html"><i class="bx bx-group"></i>About</a>
+        </li>
+        <li>
+          <a href="Gallery.html"
+            ><i class="bx bx-photo-album bx-nav"></i>Gallery</a
+          >
+        </li>
+        <li>
+          <a href="Book Table.html"
+            ><i class="bx bx-calendar-plus bx-nav"></i>Book a Table</a
+          >
+        </li>
+        <li>
+          <a href="Contact.html"
+            ><i class="bx bx-envelope bx-nav"></i>Contact</a
+          >
+        </li>
+      </ul>
+      <i class="bx bx-moon mode-icon"></i>
+      <button class="language-btn">AR</button>
+    </nav>
+
+    <!--NAVIGATION FOR MOBILE-->
+
+    <nav class="menu-mobile">
+      <a href="../index.html"><img src="../assets/Images/Logo.webp" alt="Logo" /></a>
+      <h3>
+        <a href="../index.html">Bite <span>House</span></a>
+      </h3>
+      <div class="div-btns">
+        <button class="language-btn">AR</button>
+        <i class="bx bx-moon mode-icon"></i>
+        <button class="menu-toggle" type="button" aria-label="Menu" aria-expanded="false">
+          <i class="bx bx-menu"></i>
+        </button>
+      </div>
+      <div class="popup-pages">
+        <ul>
+          <li><a href="../index.html"><i class="bx bx-home-alt"></i>Home</a></li>
+          <li><a href="Menu.html"><i class="bx bx-fork"></i>Menu</a></li>
+          <li><a href="About.html"><i class="bx bx-group"></i>About</a></li>
+          <li><a href="Gallery.html"><i class="bx bx-photo-album"></i>Gallery</a></li>
+          <li><a href="Book Table.html"><i class="bx bx-calendar-plus"></i>Book a Table</a></li>
+          <li><a href="Contact.html"><i class="bx bx-envelope"></i>Contact</a></li>
+        </ul>
+      </div>
+    </nav>
+
+
+    <!--HERO-->
+
+    <section class="hero">
+      <img
+        class="hero-img"
+        src="../assets/Images/Hero Images/Hero-Menu.webp"
+        alt="Hero"
+      />
+    </section>
+
+    <div class="parent-contain-dishes-menu">
+      <hr class="hr-left-menu hr-menu" />
+      <hr class="hr-right-menu hr-menu" />
+
+      <div class="contain-menu-dishes">
+        <div class="menu-dishes menu-all-dishes">
+          <button class="menu-dishes-btn all-dishes-btn" aria-label="All Dishes">
+            <div class="menu-dish"></div>
+            <div class="menu-dish-head"></div>
+            <div class="menu-dish-1"></div>
+            <h2>All Dishes</h2>
+          </button>
+        </div>
+        <div class="menu-dishes menu-main-dishes-filtring">
+          <button class="menu-dishes-btn main-dishes-btn" aria-label="Main Dishes">
+            <svg
+              class="w-6 h-6 text-gray-800 dark:text-white"
+              aria-hidden="true"
+              xmlns="http://www.w3.org/2000/svg"
+              width="24"
+              height="24"
+              fill="none"
+              viewBox="0 0 24 24"
+            >
+              <path
+                stroke="currentColor"
+                stroke-linecap="round"
+                stroke-linejoin="round"
+                stroke-width="2"
+                d="m4 12 2.66667-1 2.66666 1L12 11l2.6667 1 2.6666-1L20 12m-1 5H5v1c0 1.1046.89543 2 2 2h10c1.1046 0 2-.8954 2-2v-1ZM5 9.00003h14v-1c0-2.20914-1.7909-4-4-4H9c-2.20914 0-4 1.79086-4 4v1ZM18.5 14h-13c-.82843 0-1.5.6716-1.5 1.5 0 .8285.67157 1.5 1.5 1.5h13c.8284 0 1.5-.6715 1.5-1.5 0-.8284-.6716-1.5-1.5-1.5Z"
+              />
+            </svg>
+            <h2>Main Dishes</h2>
+          </button>
+        </div>
+        <div class="menu-dishes pizza-filtring">
+          <button class="menu-dishes-btn pizza-btn" aria-label="Pizzas">
+            <svg
+              class="w-6 h-6 text-gray-800 dark:text-white"
+              aria-hidden="true"
+              xmlns="http://www.w3.org/2000/svg"
+              width="24"
+              height="24"
+              fill="none"
+              viewBox="0 0 24 24"
+            >
+              <g clip-path="url(#a)">
+                <path
+                  stroke="currentColor"
+                  stroke-linecap="round"
+                  stroke-linejoin="round"
+                  stroke-width="2"
+                  d="m10.4149 10.7623.0005.0109m3.0868 3.0764.0005.0108M8.91554 15.349l.00046.0108m-.8276-8.44549L4.39857 19.9133l12.95163-3.7371m-.8271-8.43475c2.0971 2.09707 3.269 4.77055 3.5172 7.51635.067.7413-.4619 1.3752-1.1869 1.5293-1.0146.2158-1.9613-.5811-2.0926-1.615-.2412-1.9-.9437-3.5721-2.52-5.1484-1.5779-1.57793-3.3173-2.3457-5.25302-2.61955-1.02139-.1445-1.79555-1.1099-1.5387-2.10314.17236-.66653.76818-1.14208 1.45754-1.08543 2.78088.22851 5.49388 1.40332 7.61648 3.52587Z"
+                />
+              </g>
+              <defs>
+                <clipPath id="a">
+                  <path fill="#fff" d="M0 0h24v24H0z" />
+                </clipPath>
+              </defs>
+            </svg>
+            <h2>Pizzas</h2>
+          </button>
+        </div>
+        <div class="menu-dishes pasta-filtring">
+          <button class="menu-dishes-btn pasta-btn" aria-label="Pastas">
+            <svg
+              class="w-6 h-6 text-gray-800 dark:text-white"
+              aria-hidden="true"
+              xmlns="http://www.w3.org/2000/svg"
+              width="24"
+              height="24"
+              fill="none"
+              viewBox="0 0 24 24"
+            >
+              <path
+                stroke="currentColor"
+                stroke-linecap="round"
+                stroke-linejoin="round"
+                stroke-width="2"
+                d="M18.011 13H20c-.367 2.5551-2.32 4.6825-4.9766 5.6162V20H8.97661v-1.3838C6.31996 17.6825 4.36697 15.5551 4 13h14.011Zm0 0c1.0995-.0059 1.989-.8991 1.989-2 0-.8637-.5475-1.59948-1.3143-1.87934M18.011 13H18m0-3.99997c.2409 0 .4718.04258.6857.12063m0 0c.8367-1.0335.7533-2.67022-.2802-3.50694-1.0335-.83672-2.5496-.6772-3.3864.35631-.293-1.50236-1.7485-2.15377-3.2509-1.8607-1.5023.29308-2.48263 1.74856-2.18956 3.25092C8.9805 6.17263 7.6182 5.26418 6.15462 6.00131 4.967 6.59945 4.45094 8.19239 5.04909 9.38002m0 0C4.37083 9.66467 4 10.3357 4 11.1174 4 12.1571 4.84288 13 5.88263 13m-.83354-3.61998c.2866-.12029 1.09613-.40074 2.04494.3418m5.27497-.89091c1.0047-.4589 2.1913-.01641 2.6502.98832"
+              />
+            </svg>
+            <h2>Pastas</h2>
+          </button>
+        </div>
+        <div class="menu-dishes dessert-filtring">
+          <button class="menu-dishes-btn dessert-btn" aria-label="Desserts">
+            <svg
+              class="w-6 h-6 text-gray-800 dark:text-white"
+              aria-hidden="true"
+              xmlns="http://www.w3.org/2000/svg"
+              width="24"
+              height="24"
+              fill="none"
+              viewBox="0 0 24 24"
+            >
+              <path
+                stroke="currentColor"
+                stroke-linecap="round"
+                stroke-linejoin="round"
+                stroke-width="2"
+                d="M5 17.4302V15h4.33332M5 17.4302V21h14v-6h-4.3333M5 17.4302c.38672.3365.923.5698 1.66666.5698 2.66664 0 2.66666-3 2.66666-3m5.33338 0H9.33332m5.33338 0s0 3-2.6667 3c-2.66668 0-2.66668-3-2.66668-3m5.33338 0s0 3 2.6666 3c.7437 0 1.28-.2333 1.6667-.5698m-7-9.43017c.1093 0 2-1.11929 2-2.5s-1.9079-2.5-2-2.5c-.0921 0-2 1.11929-2 2.5s1.8947 2.5 2 2.5Zm0 0V11m-6 0v4h12v-4H6Z"
+              />
+            </svg>
+            <h2>Dessetes</h2>
+          </button>
+        </div>
+        <div class="menu-dishes drink-filtring">
+          <button class="menu-dishes-btn drinks-btn" aria-label="Drinks">
+            <svg
+              class="w-[24px] h-[24px] text-gray-800 dark:text-white"
+              aria-hidden="true"
+              xmlns="http://www.w3.org/2000/svg"
+              width="24"
+              height="24"
+              fill="none"
+              viewBox="0 0 24 24"
+            >
+              <path
+                stroke="currentColor"
+                stroke-linecap="round"
+                stroke-linejoin="round"
+                stroke-width="2"
+                d="M12 14c2.7614 0 5-2.6679 5-5.42928C17 7.18458 15.8809 4.06255 15.5 3h-7C8.15198 4.02095 7 7.17202 7 8.57072 7 11.3321 9.23858 14 12 14Zm0 0v7m0 0H9m3 0h3M7 9h9"
+              />
+            </svg>
+            <h2>Drinks</h2>
+          </button>
+        </div>
+      </div>
+    </div>
+
+    <div class="contain-popular-dishes">
+      <article class="dish-card main-dishes">
+        <button class="dish-card__fav" type="button">
+          <i class="fa-regular fa-heart"></i>
+        </button>
+
+        <div class="dish-card__media">
+          <img
+            src="../assets/Images/Menu Images/Burger.webp"
+            alt="Royal Burger"
+          />
+        </div>
+
+        <div class="dish-card__body">
+          <h3 class="dish-card__name">Royal Burger</h3>
+          <p class="dish-card__desc">Juicy burger layered with fresh lettuce, tomato, cheese, and our signature sauce.</p>
+
+          <div class="dish-card__footer">
+            <span class="dish-card__price"> $15 </span>
+            <span class="dish-card__rating">
+              <i class="fa-solid fa-star"></i>
+              4.9
+            </span>
+            <a class="dish-card__btn" href="Contact.html">
+              <i class="fa-solid fa-cart-shopping"></i>
+              Order Now
+              <i class="fa-solid fa-arrow-right"></i>
+            </a>
+          </div>
+        </div>
+      </article>
+      <article class="dish-card main-dishes pizza-dishes">
+        <button class="dish-card__fav" type="button">
+          <i class="fa-regular fa-heart"></i>
+        </button>
+
+        <div class="dish-card__media">
+          <img
+            src="../assets/Images/Menu Images/Pizza.webp"
+            alt="Royal Burger"
+          />
+        </div>
+
+        <div class="dish-card__body">
+          <h3 class="dish-card__name">Italian Pizza</h3>
+          <p class="dish-card__desc">Classic pizza topped with rich cheese, savory sauce, and fresh herbs.</p>
+
+          <div class="dish-card__footer">
+            <span class="dish-card__price"> $12 </span>
+            <span class="dish-card__rating">
+              <i class="fa-solid fa-star"></i>
+              4.9
+            </span>
+            <a class="dish-card__btn" href="Contact.html">
+              <i class="fa-solid fa-cart-shopping"></i>
+              Order Now
+              <i class="fa-solid fa-arrow-right"></i>
+            </a>
+          </div>
+        </div>
+      </article>
+      <article class="dish-card main-dishes">
+        <button class="dish-card__fav" type="button">
+          <i class="fa-regular fa-heart"></i>
+        </button>
+
+        <div class="dish-card__media">
+          <img
+            src="../assets/Images/Menu Images/Chicken Crispy.webp"
+            alt="Royal Burger"
+          />
+        </div>
+
+        <div class="dish-card__body">
+          <h3 class="dish-card__name">Crispy Chicken</h3>
+          <p class="dish-card__desc">Golden, crunchy chicken pieces seasoned to perfection and served hot.</p>
+
+          <div class="dish-card__footer">
+            <span class="dish-card__price"> $14 </span>
+            <span class="dish-card__rating">
+              <i class="fa-solid fa-star"></i>
+              4.8
+            </span>
+            <a class="dish-card__btn" href="Contact.html">
+              <i class="fa-solid fa-cart-shopping"></i>
+              Order Now
+              <i class="fa-solid fa-arrow-right"></i>
+            </a>
+          </div>
+        </div>
+      </article>
+      <article class="dish-card main-dishes">
+        <button class="dish-card__fav" type="button">
+          <i class="fa-regular fa-heart"></i>
+        </button>
+
+        <div class="dish-card__media">
+          <img
+            src="../assets/Images/Menu Images/Grilled Steak.webp"
+            alt="Royal Burger"
+          />
+        </div>
+
+        <div class="dish-card__body">
+          <h3 class="dish-card__name">Grilled Steak</h3>
+          <p class="dish-card__desc">Tender grilled steak with a rich savory flavor and a touch of herbs.</p>
+
+          <div class="dish-card__footer">
+            <span class="dish-card__price"> $18 </span>
+            <span class="dish-card__rating">
+              <i class="fa-solid fa-star"></i>
+              4.9
+            </span>
+            <a class="dish-card__btn" href="Contact.html">
+              <i class="fa-solid fa-cart-shopping"></i>
+              Order Now
+              <i class="fa-solid fa-arrow-right"></i>
+            </a>
+          </div>
+        </div>
+      </article>
+      <article class="dish-card pasta">
+        <button class="dish-card__fav" type="button">
+          <i class="fa-regular fa-heart"></i>
+        </button>
+
+        <div class="dish-card__media">
+          <img
+            src="../assets/Images/Menu Images/Spaghetti Bolognes.webp"
+            alt="Royal Burger"
+          />
+        </div>
+
+        <div class="dish-card__body">
+          <h3 class="dish-card__name">Spaghetti Bolognese</h3>
+          <p class="dish-card__desc">Classic Italian pasta tossed with rich tomato and slow-cooked meat sauce.</p>
+
+          <div class="dish-card__footer">
+            <span class="dish-card__price"> $13 </span>
+            <span class="dish-card__rating">
+              <i class="fa-solid fa-star"></i>
+              4.8
+            </span>
+            <a class="dish-card__btn" href="Contact.html">
+              <i class="fa-solid fa-cart-shopping"></i>
+              Order Now
+              <i class="fa-solid fa-arrow-right"></i>
+            </a>
+          </div>
+        </div>
+      </article>
+      <article class="dish-card main-dishes">
+        <button class="dish-card__fav" type="button">
+          <i class="fa-regular fa-heart"></i>
+        </button>
+
+        <div class="dish-card__media">
+          <img
+            src="../assets/Images/Menu Images/Grilled Salamon.webp"
+            alt="Royal Burger"
+          />
+        </div>
+
+        <div class="dish-card__body">
+          <h3 class="dish-card__name">Grilled Salmon</h3>
+          <p class="dish-card__desc">Fresh salmon grilled until tender and served with fragrant herbs.</p>
+
+          <div class="dish-card__footer">
+            <span class="dish-card__price"> $20 </span>
+            <span class="dish-card__rating">
+              <i class="fa-solid fa-star"></i>
+              4.9
+            </span>
+            <a class="dish-card__btn" href="Contact.html">
+              <i class="fa-solid fa-cart-shopping"></i>
+              Order Now
+              <i class="fa-solid fa-arrow-right"></i>
+            </a>
+          </div>
+        </div>
+      </article>
+      <article class="dish-card desserts">
+        <button class="dish-card__fav" type="button">
+          <i class="fa-regular fa-heart"></i>
+        </button>
+
+        <div class="dish-card__media">
+          <img
+            src="../assets/Images/Menu Images/Chocolate Brownie.webp"
+            alt="Royal Burger"
+          />
+        </div>
+
+        <div class="dish-card__body">
+          <h3 class="dish-card__name">Chocolate Brownie</h3>
+          <p class="dish-card__desc">Rich, fudgy chocolate brownie with a soft center and deep cocoa flavor.</p>
+
+          <div class="dish-card__footer">
+            <span class="dish-card__price"> $9 </span>
+            <span class="dish-card__rating">
+              <i class="fa-solid fa-star"></i>
+              4.8
+            </span>
+            <a class="dish-card__btn" href="Contact.html">
+              <i class="fa-solid fa-cart-shopping"></i>
+              Order Now
+              <i class="fa-solid fa-arrow-right"></i>
+            </a>
+          </div>
+        </div>
+      </article>
+      <article class="dish-card desserts">
+        <button class="dish-card__fav" type="button">
+          <i class="fa-regular fa-heart"></i>
+        </button>
+
+        <div class="dish-card__media">
+          <img
+            src="../assets/Images/Menu Images/Lava Cake.webp"
+            alt="Royal Burger"
+          />
+        </div>
+
+        <div class="dish-card__body">
+          <h3 class="dish-card__name">Lava Cake</h3>
+          <p class="dish-card__desc">Warm chocolate cake with a delicate crust and a smooth, flowing center.</p>
+
+          <div class="dish-card__footer">
+            <span class="dish-card__price"> $11 </span>
+            <span class="dish-card__rating">
+              <i class="fa-solid fa-star"></i>
+              4.9
+            </span>
+            <a class="dish-card__btn" href="Contact.html">
+              <i class="fa-solid fa-cart-shopping"></i>
+              Order Now
+              <i class="fa-solid fa-arrow-right"></i>
+            </a>
+          </div>
+        </div>
+      </article>
+      <article class="dish-card drinks">
+        <button class="dish-card__fav" type="button">
+          <i class="fa-regular fa-heart"></i>
+        </button>
+
+        <div class="dish-card__media">
+          <img
+            src="../assets/Images/Menu Images/Mango Juice.webp"
+            alt="Royal Burger"
+          />
+        </div>
+
+        <div class="dish-card__body">
+          <h3 class="dish-card__name">Mango Juice</h3>
+          <p class="dish-card__desc">Refreshing mango juice blended smooth for a naturally sweet taste.</p>
+
+          <div class="dish-card__footer">
+            <span class="dish-card__price"> $6 </span>
+            <span class="dish-card__rating">
+              <i class="fa-solid fa-star"></i>
+              4.8
+            </span>
+            <a class="dish-card__btn" href="Contact.html">
+              <i class="fa-solid fa-cart-shopping"></i>
+              Order Now
+              <i class="fa-solid fa-arrow-right"></i>
+            </a>
+          </div>
+        </div>
+      </article>
+      <article class="dish-card drinks">
+        <button class="dish-card__fav" type="button">
+          <i class="fa-regular fa-heart"></i>
+        </button>
+
+        <div class="dish-card__media">
+          <img
+            src="../assets/Images/Menu Images/Strawberry Milkshake.webp"
+            alt="Royal Burger"
+          />
+        </div>
+
+        <div class="dish-card__body">
+          <h3 class="dish-card__name">Strawberry Milkshake</h3>
+          <p class="dish-card__desc">Creamy strawberry milkshake blended with sweet strawberries.</p>
+
+          <div class="dish-card__footer">
+            <span class="dish-card__price"> $8 </span>
+            <span class="dish-card__rating">
+              <i class="fa-solid fa-star"></i>
+              4.9
+            </span>
+            <a class="dish-card__btn" href="Contact.html">
+              <i class="fa-solid fa-cart-shopping"></i>
+              Order Now
+              <i class="fa-solid fa-arrow-right"></i>
+            </a>
+          </div>
+        </div>
+      </article>
+    </div>
+
+    <!--FOOTER-->
+
+    <footer>
+      <img src="../assets/Images/Footer.webp" alt="Footer" />
+      <div class="dish"></div>
+      <div class="head"></div>
+      <div class="dish-1"></div>
+      <h2 id="h2-footer">Good Food, <span id="great">Great Moments</span></h2>
+      <p id="p-footer">Share delicious moments with your family and friends.</p>
+      <a href="Menu.html"
+        ><button class="btn-footer">
+          Order Now
+          <i class="fa-solid fa-arrow-right"></i>
+        </button>
+      </a>
+    </footer>
+
+    <script src="../JS/app.js" defer></script>
+  </body>
+</html>
