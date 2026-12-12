@@ -14,6 +14,8 @@ document.addEventListener("DOMContentLoaded", () => {
     modeBtn.addEventListener("click", () => {
       modeBtn.classList.toggle("bx-moon");
       modeBtn.classList.toggle("bx-sun");
+
+      document.body.classList.toggle("dark-mode");
     });
   });
 
